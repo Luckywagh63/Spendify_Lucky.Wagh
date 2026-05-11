@@ -67,4 +67,4 @@ Endpoint: `https://api.frankfurter.app/latest?from=USD&to=INR`
 - **localStorage** — Client-side persistence
 =======
 # Spendify_Lucky.Wagh
->>>>>>> bbc873528ab671c5c618e9c47797bf12763b35bf
+
