@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-cream text-ink;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+  }
+  body { @apply antialiased; }
+  * { @apply border-sand; }
+  ::selection { @apply bg-accent text-cream; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-sand; }
+  ::-webkit-scrollbar-thumb { @apply bg-warm rounded-full; }
+}
+
+@layer components {
+  .input-base {
+    @apply w-full bg-white border border-sand rounded-xl px-4 py-3.5 text-ink placeholder-warm
+    focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent
+    transition-all duration-200 font-body text-base;
+  }
+  .btn-primary {
+    @apply bg-accent hover:bg-accent-dark text-cream font-semibold px-7 py-3.5 rounded-xl
+    transition-all duration-200 hover:shadow-lg hover:shadow-accent/25
+    active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed text-base;
+  }
+  .btn-ghost {
+    @apply bg-transparent hover:bg-sand text-muted hover:text-ink font-medium px-4 py-2 rounded-lg
+    transition-all duration-200 active:scale-95 text-sm;
+  }
+  .card { @apply bg-white rounded-2xl border border-sand shadow-sm; }
+  .tag { @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold; }
+}
