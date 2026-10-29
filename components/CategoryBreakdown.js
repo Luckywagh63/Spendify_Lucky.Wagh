@@ -1,5 +1,6 @@
 import { CATEGORIES, getCategoryById, formatAmount } from "../utils/constants";
 
+
 export default function CategoryBreakdown({ expenses }) {
   const total = expenses.reduce((sum, e) => sum + Number(e.amount), 0);
 
